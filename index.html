@@ -157,148 +157,503 @@ button:hover {
 
 @keyframes floatUp {
     to {
-        transform: translateY(-110vh) rotate(360deg);
-        opacity: 0;
-    }
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 18th Birthday Catherine 🩵</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #03045e, #0077b6, #48cae4);
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+.stripes {
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 40px,
+        rgba(255,255,255,0.035) 40px,
+        rgba(255,255,255,0.035) 80px
+    );
+    pointer-events: none;
+    z-index: -1;
+}
+
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: auto;
+    padding: 55px 0;
+}
+
+h1 {
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    margin-bottom: 15px;
+    animation: glow 2s infinite alternate;
+}
+
+.name {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(2.8rem, 8vw, 4.5rem);
+    color: #ade8f4;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px #00b4d8;
+}
+
+.subtitle {
+    line-height: 1.9;
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+.card {
+    background: rgba(255,255,255,0.13);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 22px;
+    padding: 28px 22px;
+    margin: 25px 0;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    color: #caf0f8;
+    margin-bottom: 18px;
+    font-size: 1.35rem;
+}
+
+.card p {
+    line-height: 1.9;
+    font-size: 0.96rem;
+}
+
+button {
+    background: linear-gradient(45deg, #0077b6, #48cae4);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 20px #90e0ef;
+}
+
+#letter {
+    display: none;
+    text-align: left;
+    background: rgba(0,119,182,0.25);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 22px;
+    border-radius: 15px;
+    margin-top: 20px;
+    line-height: 2;
+    animation: fadeIn 1s ease;
+    white-space: pre-line;
 }
 
 #surprise {
     display: none;
     font-family: 'Great Vibes', cursive;
-    font-size: 2.5rem;
+    font-size: 2.1rem;
     margin: 25px 0;
-    color: white;
-    text-shadow: 0 0 15px #168ac0;
+    color: #caf0f8;
+    text-shadow: 0 0 15px #00b4d8;
+    animation: fadeIn 1s ease;
+    line-height: 1.7;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    z-index: 5;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 8px #90e0ef;
+    }
+    to {
+        text-shadow: 0 0 25px #48cae4,
+                     0 0 40px #00b4d8;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.footer {
+    padding: 25px 15px;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+}
+
+.footerHeart {
+    color: #90e0ef;
+    animation: heartbeat 1s infinite;
+    display: inline-block;
+}
+
+.signature {
+    display: block;
+    margin-top: 10px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.8rem;
+    letter-spacing: 0;
+    color: #caf0f8;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.4);
+    }
+}
+
+@media(max-width: 480px) {
+    .container {
+        width: 92%;
+        padding: 40px 0;
+    }
+
+    .card {
+        padding: 23px 17px;
+    }
+
+    .card p {
+        font-size: 0.9rem;
+    }
+
+    button {
+        font-size: 0.85rem;
+    }
+
+    #surprise {
+        font-size: 1.8rem;
+    }
 }
 </style>
 </head>
 
 <body>
+
 <div class="stripes"></div>
 
 <main class="container">
-    <h1>Happy 19th Birthday</h1>
-    <div class="name">Grace Mary Njeri 🩵</div>
+
+    <h1>🎂 Happy 18th Birthday 🎂</h1>
+
+    <div class="name">Catherine 🩵</div>
 
     <p class="subtitle">
-        Today is all about celebrating the beautiful soul who makes my world brighter.
-        You deserve all the happiness this world can offer.
+        To my amazing friend, Catherine!
+
+        Today is all about celebrating you.
+        You deserve happiness, laughter and all the beautiful
+        things life has to offer. 🥹🩵
     </p>
 
     <div class="card">
-        <h2>🩵 To My Beautiful Birthday Girl 🩵</h2>
+
+        <h2>🩵 Welcome to 18!</h2>
+
         <p>
-            Happy birthday, my love! Today you turn 19, and I hope this new chapter
-            brings you endless joy, beautiful memories, big dreams and countless
-            reasons to smile. Never forget how special you are.
+            Happy 18th birthday, Catherine! 🥳🎉
+
+            Look at you turning 18! Officially an adult now.
+            No more hiding behind the "I'm still a child" excuse. 😂😂
+
+            Honestly, I wish you nothing but happiness, success,
+            good health, peace, and endless blessings.
+
+            May this new chapter open doors to amazing opportunities
+            and bring you closer to everything you've ever dreamed of.
+
+            May you grow wiser, stronger, richer
+            (please don't forget your friends when the money starts coming 😂),
+            and happier every single day.
         </p>
+
     </div>
 
     <div class="card">
-        <h2>💌 A Little Love Letter</h2>
+
+        <h2>💌 A Little Birthday Message</h2>
+
         <p>
-            I have a little something to tell you...
+            There's something I want to tell you...
         </p>
 
-        <button onclick="openLetter()">Open Your Love Letter 💗</button>
+        <button onclick="openLetter()">
+            Open Your Birthday Letter 💌
+        </button>
 
         <div id="letter">
-            My dearest Grace,
 
-            <br><br>
+            Dear Catherine,
 
-            I wish I could put into words just how much you mean to me.
-            You are a beautiful part of my life, and every moment with you
-            is something I treasure.
+            Jokes aside, I genuinely want you to know that
+            you're an amazing person, and I'm glad to have you
+            as a friend.
 
-            <br><br>
+            As you step into this new chapter of life,
+            I hope you never lose the beautiful personality
+            that makes you who you are.
 
-            As you turn 19, I pray that life treats you gently, that your
-            dreams come true, and that your heart always has reasons to smile.
+            Keep smiling, keep laughing, keep being yourself,
+            and never stop chasing your dreams.
 
-            <br><br>
+            Life won't always be easy, but I hope you always
+            find the courage to face challenges, the strength
+            to overcome difficult moments, and the wisdom
+            to make the best decisions.
 
-            Keep being the amazing person you are. You deserve love,
-            peace, success and every beautiful thing life has to offer.
+            May your 18th year be filled with unforgettable memories,
+            genuine friendships, unexpected blessings,
+            and plenty of reasons to laugh until your stomach hurts.
 
-            <br><br>
+            And please, now that you're 18, remember that
+            adulthood comes with responsibilities.
 
-            Happy birthday, my love. I am so lucky to have you. 🩵
+            Unfortunately, there's no customer care number
+            to complain to. 😂😭
 
-            <br><br>
+            With friendship, laughter, and lots of good wishes,
 
-            Forever yours,<br>
-            Luka ❤️
+            Karis 🩵
+
         </div>
+
     </div>
 
     <div class="card">
-        <h2>🎁 One More Surprise</h2>
-        <p>There's something special waiting just for you.</p>
-        <button onclick="showSurprise()">Tap for Your Surprise ✨</button>
-        <div id="surprise">You are my favourite person, Grace! 🩵</div>
+
+        <h2>🎁 One Last Surprise!</h2>
+
+        <p>
+            Catherine, there's something special I want you to know.
+            Tap below! 🥹🩵
+        </p>
+
+        <button onclick="showSurprise()">
+            Tap for Your Surprise ✨
+        </button>
+
+        <div id="surprise">
+
+            Catherine, if nobody has told you today,
+            YOU ARE AMAZING!
+
+            You're beautiful, cute, gorgeous, and such
+            a good-looking human being. 😂🥹🩵
+
+            And honestly, I don't know what kind of special
+            charm you carry, but you've somehow managed
+            to become one of those people who bring a smile
+            to my face.
+
+            Maybe it's your personality, maybe it's your looks,
+            or maybe it's just your mysterious Catherine magic. 😂🥹
+
+            Never forget how special you are.
+            Keep smiling, keep shining, and never let anyone
+            dim your light.
+
+            May your smile never fade, your dreams never die,
+            and your happiness never run out.
+
+            <br><br>
+
+            HAPPY 18TH BIRTHDAY! 🎂🩵
+
+            <br><br>
+
+            And yes, I know I'm late, but at least I showed up
+            before the calendar changed.
+
+            THAT'S WHAT MATTERS! 😂😂
+
+            <br><br>
+
+            Enjoy your special day, birthday girl!
+
+            <br><br>
+
+            With friendship, laughter, and lots of good wishes,
+
+            Karis 🩵
+
+        </div>
+
     </div>
+
+    <div class="card">
+
+        <h2>😂 About This Late Birthday Wish</h2>
+
+        <p>
+            First of all... BEFORE YOU COMPLAIN,
+            YES, I KNOW I'M LATE! 😭😂
+
+            I know your birthday is almost coming to an end,
+            and here I am showing up like someone who missed
+            the whole party but still wants a piece of the cake. 😂
+
+            But as they say, better late than never, right?
+
+            Besides, good wishes don't expire at midnight!
+
+            So kindly accept this late delivery. 😂🩵
+        </p>
+
+    </div>
+
 </main>
 
 <footer class="footer">
-    MADE WITH <span class="footerHeart">♥</span> JUST FOR GRACE
 
-    <br>
+    MADE WITH <span class="footerHeart">♥</span>
+    JUST FOR CATHERINE
 
     <span class="signature">
-        Made by your love, Luka 🩵
+        From your friend, Karis 🩵
     </span>
+
 </footer>
 
 <script>
+
 function openLetter() {
+
     const letter = document.getElementById("letter");
-    letter.style.display = letter.style.display === "block" ? "none" : "block";
+
+    if (letter.style.display === "block") {
+        letter.style.display = "none";
+    } else {
+        letter.style.display = "block";
+    }
+
 }
 
 function showSurprise() {
-    document.getElementById("surprise").style.display = "block";
+
+    const surprise = document.getElementById("surprise");
+
+    surprise.style.display = "block";
+
     confetti();
+
 }
 
 function createHeart() {
+
     const heart = document.createElement("div");
+
     heart.className = "heart";
-    heart.innerHTML = ["💗", "🩵", "💕", "✨", "❤️"][Math.floor(Math.random() * 5)];
+
+    heart.innerHTML = [
+        "🩵", "💙", "✨", "🦋", "🤍", "🥹"
+    ][Math.floor(Math.random() * 6)];
+
     heart.style.left = Math.random() * 100 + "vw";
-    heart.style.fontSize = (15 + Math.random() * 20) + "px";
-    heart.style.animationDuration = (4 + Math.random() * 5) + "s";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+    heart.style.animationDuration =
+        (4 + Math.random() * 5) + "s";
 
     document.body.appendChild(heart);
 
     setTimeout(() => heart.remove(), 9000);
+
 }
 
 setInterval(createHeart, 450);
 
 function confetti() {
+
     for (let i = 0; i < 80; i++) {
+
         const piece = document.createElement("div");
-        piece.innerHTML = ["🎉", "💗", "✨", "🩵"][Math.floor(Math.random() * 4)];
+
+        piece.innerHTML = [
+            "🎉", "🩵", "✨", "💙", "🥳", "🦋"
+        ][Math.floor(Math.random() * 6)];
+
         piece.style.position = "fixed";
         piece.style.left = Math.random() * 100 + "vw";
         piece.style.top = "-30px";
         piece.style.fontSize = "22px";
         piece.style.zIndex = "10";
         piece.style.pointerEvents = "none";
-        piece.style.transition = "transform 3s linear, opacity 3s";
+        piece.style.transition =
+            "transform 3s linear, opacity 3s";
 
         document.body.appendChild(piece);
 
         setTimeout(() => {
+
             piece.style.transform =
-                `translateY(${window.innerHeight + 100}px) rotate(${Math.random() * 720}deg)`;
+                `translateY(${window.innerHeight + 100}px)
+                 rotate(${Math.random() * 720}deg)`;
+
             piece.style.opacity = "0";
+
         }, 50);
 
         setTimeout(() => piece.remove(), 3200);
+
     }
+
 }
+
 </script>
 
 </body>
